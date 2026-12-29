@@ -1,5 +1,8 @@
 # Lex_Europia
 📌 Project Overview
+
+<img width="960" height="564" alt="image" src="https://github.com/user-attachments/assets/1c348604-14bc-49e3-8bb5-d0c4b4e6e18f" />
+
 LexEuropa is a data analysis project focused on analyzing legal case data using Microsoft Excel and Power BI.
 📊 Dataset Description
 The dataset contains legal case-related information used for data cleaning, data transformation, and analysis.
